@@ -15,6 +15,9 @@ on:
       - '.github/workflows/gold-images.yml'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   gold:
     runs-on: windows-latest
