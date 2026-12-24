@@ -31,29 +31,14 @@ The `main` branch is the default branch for pull requests and most other develop
 
 Releases are based on a stable `main` branch. Use of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) is encouraged.
 
-## 📖 Stride Documentation Landscape
+## 🗂️ Stride repository landscape
 
-The Stride documentation is organized across different locations. Here's how it's structured:
+Stride is spread out across multiple repositories:
 
-1. [Stride Game Engine](https://github.com/stride3d/stride) - The main repository for Stride, a free and open-source 2D and 3D game engine.
-   - [Contributing to Stride](https://doc.stride3d.net/latest/en/contributors/engine/index.html) - A guide for developers interested in contributing to or developing the Stride engine.
-1. [Stride Website](https://www.stride3d.net/) - The official site showcasing Stride, featuring:
-   - [Features](https://www.stride3d.net/features/) 
-   - [Blog](https://www.stride3d.net/blog/)
-   - [Community](https://www.stride3d.net/community/)
-   - [Download](https://www.stride3d.net/download/)
-   - [Sponsor](https://www.stride3d.net/sponsor/)
-   - [Contributing to the Website](https://doc.stride3d.net/latest/en/contributors/website/index.html) - Guide for contributing to the Stride website.
-2. [Stride Docs](https://doc.stride3d.net/) - The official documentation, including:
-   - [Manual](https://doc.stride3d.net/latest/en/manual/index.html)
-   - [Tutorials](https://doc.stride3d.net/latest/en/tutorials/index.html)
-   - [Release Notes](https://doc.stride3d.net/latest/en/ReleaseNotes/ReleaseNotes.html)
-   - [Ways to contribute](https://doc.stride3d.net/latest/en/contributors/index.html)
-   - [API Reference](https://doc.stride3d.net/latest/en/api/index.html)
-   - [Community Resources](https://doc.stride3d.net/latest/en/community-resources/index.html) - Demos, articles, shaders, physics examples, and more.
-   - [Contributing to the Docs](https://doc.stride3d.net/latest/en/contributors/documentation/index.html) - Guide for contributing to the Stride documentation.
-4. [Stride Community Toolkit](https://stride3d.github.io/stride-community-toolkit/index.html) - A set of C# helpers and extensions to enhance your experience with the Stride game engine.
-   - [Contributing to Toolkit](https://github.com/stride3d/stride-community-toolkit) - Contribute to or explore the toolkit's source code.
+1. [`stride3d/stride`](https://github.com/stride3d/stride) - the main repository for Stride, containing its source code, tests and architecture documentation.
+2. [`stride3d/stride-website`](https://github.com/stride3d/stride-website) ([website link](https://www.stride3d.net/)) - repository for the official Stride website.
+3. [`stride3d/stride-docs`](https://github.com/stride3d/stride-docs) ([website link](https://doc.stride3d.net/)) - repository for the documentation website. API documentation and architecture docs are generated from `stride3d/stride`.
+4. [`stride3d/stride-community-toolkit`](https://github.com/stride3d/stride-community-toolkit) ([website link](https://stride3d.github.io/stride-community-toolkit/index.html)) - repository for the community toolkit, a set of C# helpers and extensions to enhance your experience with the engine.
 
 ## 🛡️License
 
